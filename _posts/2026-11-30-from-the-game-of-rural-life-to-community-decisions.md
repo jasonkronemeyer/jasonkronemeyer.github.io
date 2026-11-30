@@ -21,7 +21,7 @@ tags:
 excerpt: "Data modeling tells us what exists, network science reveals how it is connected, game theory helps us examine interdependent choices, and systems thinking helps communities explore what happens next."
 ---
 
-assets/images/IMG_4317.png
+![IMG_4317](/assets/images/IMG_4317.png)
 
 Communities know a great deal about themselves. Residents know which organizations people trust, which roads fail in winter, where cellular service disappears, which families lack reliable broadband, which institutions cooperate, who can get something done, and where help becomes difficult to find. Yet much of that knowledge is distributed across people, organizations, records, conversations, and lived experience. The challenge is not simply gathering more data. It is finding ways to represent what a community knows, understand how its parts are connected, examine the choices available to people and institutions, and learn what happens when those choices change the system.
 
