@@ -39,13 +39,21 @@ The technology involved may be a smartphone today, a tablet tomorrow, and an AI-
 
 The Digital Citizen can be understood through eight transferable capabilities: **Connect, Identify, Navigate, Communicate, Create, Evaluate, Protect, and Participate.** These capabilities are intentionally independent of particular products or devices.
 
-**Connect** means being able to reach the networks, devices, people, and services necessary for participation. For an Elder or Senior, this may involve broadband, cellular service, Wi-Fi, accessibility technology, or knowing where trusted connectivity is available in the community. **Identify** means managing identity in digital environments. Healthcare organizations, banks, government agencies, Tribal services, and other institutions increasingly require accounts, passwords, multifactor authentication, identity verification, and account recovery.
+**Connect** means being able to reach the networks, devices, people, and services necessary for participation. For an Elder or Senior, this may involve broadband, cellular service, Wi-Fi, accessibility technology, or knowing where trusted connectivity is available in the community. 
 
-**Navigate** means finding one's way through digital information and services. A Digital Citizen should increasingly be able to find an appointment, transportation option, community resource, healthcare result, government benefit, or trusted source of assistance. **Communicate** means maintaining relationships and interacting effectively with people and institutions through appropriate digital channels, whether through text, email, video, patient messaging, social networks, or emerging technologies.
+**Identify** means managing identity in digital environments. Healthcare organizations, banks, government agencies, Tribal services, and other institutions increasingly require accounts, passwords, multifactor authentication, identity verification, and account recovery.
 
-**Create** means being able to do something with technology: complete a form, make an appointment, upload a photograph, submit an application, share a document, create content, or provide information. **Evaluate** means deciding what deserves trust. Digital Citizens increasingly encounter fraudulent messages, misleading health claims, misinformation, manipulated media, algorithmic recommendations, and AI-generated content.
+**Navigate** means finding one's way through digital information and services. A Digital Citizen should increasingly be able to find an appointment, transportation option, community resource, healthcare result, government benefit, or trusted source of assistance. 
 
-**Protect** means safeguarding identity, accounts, devices, personal information, financial resources, privacy, and well-being. Finally, **Participate** brings the other capabilities together. A Digital Citizen uses technology to participate in healthcare, family, culture, education, finance, government, recreation, community, and civic life.
+**Communicate** means maintaining relationships and interacting effectively with people and institutions through appropriate digital channels, whether through text, email, video, patient messaging, social networks, or emerging technologies.
+
+**Create** means being able to do something with technology: complete a form, make an appointment, upload a photograph, submit an application, share a document, create content, or provide information. 
+
+**Evaluate** means deciding what deserves trust. Digital Citizens increasingly encounter fraudulent messages, misleading health claims, misinformation, manipulated media, algorithmic recommendations, and AI-generated content.
+
+**Protect** means safeguarding identity, accounts, devices, personal information, financial resources, privacy, and well-being. 
+
+Finally, **Participate** brings the other capabilities together. A Digital Citizen uses technology to participate in healthcare, family, culture, education, finance, government, recreation, community, and civic life.
 
 These eight capabilities should not become another checklist that someone either passes or fails. They represent a pathway through which an individual can identify the particular support needed to accomplish a meaningful goal.
 
