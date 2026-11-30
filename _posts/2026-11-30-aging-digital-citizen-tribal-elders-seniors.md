@@ -1,5 +1,6 @@
 ---
 layout: post
+status: brainstorming
 title: "The Aging Digital Citizen: Connecting Tribal Elders and Seniors to Opportunity, Independence, and Community"
 date: 2026-11-30
 author: "Jason Kronemeyer"
@@ -21,8 +22,6 @@ tags:
   - Connected Data Intelligence
 published: true
 ---
-
-# The Aging Digital Citizen: Connecting Tribal Elders and Seniors to Opportunity, Independence, and Community
 
 Digital citizenship does not begin when a child enters school, and it does not end when someone leaves the workforce. It is a lifelong capacity to participate confidently, safely, critically, and meaningfully in a society where digital systems increasingly shape how we communicate, receive healthcare, manage finances, access government services, learn, work, and participate in our communities.
 
