@@ -1,5 +1,6 @@
 ---
 layout: post
+status: brainstorming
 title: "From the Game of Rural Life to the Science of Community Decisions"
 date: 2026-11-30
 author: Jason Kronemeyer
