@@ -65,7 +65,10 @@ Consider an Elder who says, **“I want to see my healthcare information.”** T
 
 Perhaps the person already has seven of those capabilities and needs help with only one. That is why beginning with “computer basics” is often the wrong approach. Begin with the person's objective. Identify the barrier. Teach what is necessary. Let the learner accomplish something that matters. Then build from there.
 
-## An Elder Is Not an Empty Node
+
+## Knowledge Is Already in the Room
+
+Digital inclusion does not begin with technology. It begins by recognizing the knowledge, relationships, experience, and agency already present in a community. Research by Jean Hardy, Megan Gleason, and Ava Francesca Battocchio offers a useful example. When conventional design probes struggled to capture rural residents' experiences with broadband, the researchers developed a game-based approach that surfaced connections among infrastructure, community relationships, resource access, place, and everyday life (Hardy et al., 2025). Their work argues for designing "from the rural" rather than merely for rural people, a distinction that matters equally when working with Tribal Elders and seniors. Elders do not enter digital-inclusion programs waiting for us to supply knowledge or connection. They arrive with knowledge, histories, relationships, skills, responsibilities, and trusted networks of their own. Effective digital inclusion begins there.
 
 There is another important principle, particularly when working with Tribal Elders. The Digital Citizen curriculum should never position the learner as an empty container waiting for someone younger or more technologically experienced to provide knowledge.
 
@@ -140,3 +143,7 @@ For Tribal Elders, that individual agency exists within another important relati
 That is why aging-adult digital education should not be primarily about teaching people to use computers. It should be about sustaining the capacity to participate. A successful Digital Citizen program should leave an Elder or Senior not simply knowing more about technology, but more able to say:
 
 > **I can do this. I understand what is happening. I know when to ask questions. I know where to find help. I can make my own choice. And I remain connected to the people and community that matter to me.**
+
+### Reference
+
+Hardy, J., Gleason, M., & Battocchio, A. F. (2025). Playing with rural design: Design probe failure & community disconnections. *Proceedings of the 12th International Conference on Communities & Technologies (C&T 2025)*, 339–355. ACM. https://doi.org/10.1145/3742800.3742830
