@@ -23,6 +23,8 @@ tags:
 published: true
 ---
 
+![IMG_4314](/assets/images/IMG_4314.png)
+
 Digital citizenship does not begin when a child enters school, and it does not end when someone leaves the workforce. It is a lifelong capacity to participate confidently, safely, critically, and meaningfully in a society where digital systems increasingly shape how we communicate, receive healthcare, manage finances, access government services, learn, work, and participate in our communities.
 
 That makes digital citizenship particularly important for Tribal Elders and Seniors. Too often, digital education for older adults begins with an assumption that they are behind. The solution then becomes another class about computers, smartphones, email, or the internet. Technology skills certainly matter, but starting there risks misunderstanding both the learner and the problem.
