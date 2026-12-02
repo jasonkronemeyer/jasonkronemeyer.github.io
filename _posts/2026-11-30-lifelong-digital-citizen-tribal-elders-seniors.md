@@ -1,7 +1,7 @@
 ---
 layout: post
 status: brainstorming
-title: "The Aging Digital Citizen: Connecting Tribal Elders and Seniors to Opportunity, Independence, and Community"
+title: "The Lifelong Digital Citizen: Connecting Tribal Elders and Seniors to Opportunity, Independence, and Community"
 date: 2026-11-30
 author: "Jason Kronemeyer"
 description: "A strengths-based framework for lifelong digital citizenship that centers the agency, knowledge, sovereignty, and community participation of Tribal Elders and Seniors."
@@ -20,6 +20,7 @@ tags:
   - Tribal sovereignty
   - intergenerational learning
   - Connected Data Intelligence
+  - EUPConnect Collaborative
 published: true
 ---
 
