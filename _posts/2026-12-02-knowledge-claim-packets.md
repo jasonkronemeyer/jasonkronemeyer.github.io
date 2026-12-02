@@ -1,5 +1,6 @@
 ---
 layout: post
+status: brainstorming 
 title: "Knowledge Claim Packets: Connecting What We Know to Why We Believe It"
 date: 2026-12-02
 author: Jason Kronemeyer
@@ -18,7 +19,7 @@ tags:
 excerpt: "The proposed Knowledge Claim Packet is a way of keeping a claim connected to the evidence, source, context, and provenance needed to understand and evaluate it. Rather than simply telling us what a system knows, a KCP helps us inspect why we think we know it."
 ---
 
-# Knowledge Claim Packets: Connecting What We Know to Why We Believe It
+[Knowledge Claim Packet Image](assets/images/2630D2D8-0BCF-46BC-B04C-6D0FCAA23FF6.png)
 
 Information systems are very good at storing facts. They are less good at preserving the chain of evidence, interpretation, and context that caused something to be treated as a fact in the first place. By the time information has moved from a source document into a dataset, from a dataset into an analysis, and from an analysis into a dashboard, knowledge graph, artificial intelligence system, policy recommendation, or grant application, much of that context can be lost.
 
