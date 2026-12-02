@@ -37,10 +37,6 @@ keywords:
 license: "CC BY 4.0"
 ---
 
-# From Digital Citizen to Digital Opportunity
-
-## Aligning an Individualized Competency Model with Michigan’s Digital Equity Plan and the Digital Opportunities Compass
-
 *This article follows the earlier Digital Citizen discussion, which proposed eight transferable capabilities: Connect, Identify, Navigate, Communicate, Create, Evaluate, Protect, and Participate. The next question is whether that individual competency model aligns with Michigan’s digital-equity strategy and the broader systems view offered by the Digital Opportunities Compass.*
 
 ![Overview connecting Michigan’s Digital Equity Plan, the Digital Opportunities Compass, and Digital Citizen competencies to individualized learning and meaningful outcomes](/assets/images/IMG_4308.png)
