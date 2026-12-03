@@ -1,3 +1,4 @@
+---
 layout: post
 title: "The Network Knows"
 subtitle: "What a Career in Signals Intelligence, Networking, and Connected Infrastructure Taught Me About Listening to the Systems We Already Have"
