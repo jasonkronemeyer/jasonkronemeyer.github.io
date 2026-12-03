@@ -1,5 +1,6 @@
 ---
 layout: post
+status: op-ed
 title: "Computational Sovereignty: The Infrastructure We Reject Today May Be the Capability We Need Tomorrow"
 date: 2026-12-03
 categories: [digital opportunity, infrastructure, cybersecurity, economic development]
