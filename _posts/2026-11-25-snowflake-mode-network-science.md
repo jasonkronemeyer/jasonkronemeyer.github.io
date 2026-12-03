@@ -1,10 +1,10 @@
 ---
 layout: post
 status: brainstorming
-title: "The Snowflake Model in Network Science Terms"
+title: "The Snowflake Model of Community Development in Network Science Terms"
 date: 2026-11-25
 author: Jason Kronemeyer
-description: "A network-science explanation of the Digital Opportunity Snowflake and its relationship to Digital Citizenship, Michigan's Inclusive Training, Technology, and Equity Network (MITTEN), the Digital Opportunities Intelligence Network (DOIN), Digital Opportunities Compass, the Knowledge Commons, and Holistic Return on Investment (ROI)."
+description: "A network-science explanation of the Digital Opportunity Snowflake model of Community Development and its relationship to Digital Citizenship, Michigan's Inclusive Training, Technology, and Equity Network (MITTEN), the Digital Opportunities Intelligence Network (DOIN), Digital Opportunities Compass, the Knowledge Commons, and Holistic Return on Investment (ROI)."
 categories:
   - digital-opportunity
   - community-development
@@ -21,7 +21,7 @@ tags:
 math: true
 ---
 
-In network-science terms, the proposed **snowflake is not really a hub-and-spoke network**, even though a visual representation can initially look like one. A better description is a **multilayer, person-centered network whose communities correspond to opportunity domains and whose purpose is to increase each resident's reachable opportunities**.
+In network-science terms, the proposed **snowflake model of community development is not really a hub-and-spoke network**, even though a visual representation can initially look like one. A better description is a **multilayer, person-centered network whose communities correspond to opportunity domains and whose purpose is to increase each resident's reachable opportunities**.
 
 That distinction is important for the Digital Opportunities Intelligence Network (DOIN) and Michigan's Inclusive Training, Technology, and Equity Network (MITTEN).
 
