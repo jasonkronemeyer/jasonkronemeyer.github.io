@@ -4,7 +4,7 @@ title: "The Network Knows"
 subtitle: "What a Career in Signals Intelligence, Networking, and Connected Infrastructure Taught Me About Listening to the Systems We Already Have"
 date: 2026-11-05
 author: Jason F. Kronemeyer
-status: draft
+status: story
 categories:
   - Connected Data Intelligence
   - Intelligent Infrastructure
