@@ -25,9 +25,7 @@ Bitcoin mining is an interesting example because it exposes how narrowly we some
 
 As the [Bitcoin Developer Guide explains](https://developer.bitcoin.org/devguide/mining.html?gh_jid=2451849), Bitcoin mining contributes to the security of the Bitcoin network through proof-of-work, a process involving specialized computing equipment performing cryptographic hashing. But securing a cryptocurrency network is not the same as developing the encryption technologies protecting hospitals, financial institutions, or government communications. And the specialized computers used for mining cannot simply be repurposed for artificial intelligence or advanced scientific research.
 
-We should be clear about those distinctions.
-
-But a mining operation may also require substantial electrical infrastructure, high-capacity telecommunications, cooling systems, power management, and technical expertise. Some of those supporting assets could have applications beyond cryptocurrency, provided the engineering and economics justify their reuse.
+We should be clear about those distinctions. But a mining operation may also require substantial electrical infrastructure, high-capacity telecommunications, cooling systems, power management, and technical expertise. Some of those supporting assets could have applications beyond cryptocurrency, provided the engineering and economics justify their reuse.
 
 The question isn't whether Bitcoin mining itself is essential to national security. It's whether we're capable of distinguishing between an industry's immediate business model and the broader infrastructure and capabilities that might accompany it.
 
@@ -35,9 +33,7 @@ We've encountered this problem before with broadband.
 
 For years, we evaluated broadband primarily as a way to deliver Internet service. But the real opportunity was never simply faster connections. It was what those connections could enable: education, healthcare, research, entrepreneurship, public safety, and community development.
 
-The infrastructure was the foundation, not the destination.
-
-Computational infrastructure deserves the same consideration.
+The infrastructure was the foundation, not the destination. Computational infrastructure deserves the same consideration.
 
 ## Computational Sovereignty Is About Capacity
 
@@ -49,11 +45,7 @@ More importantly, it involves maintaining the capacity to make informed decision
 
 A nation that depends entirely on others for essential computational capabilities risks losing meaningful control over critical parts of its economy and security. A region without technical expertise becomes dependent on outside organizations to design and maintain its infrastructure. And a community without the institutional capacity to understand emerging technologies may find that its only choices are to accept someone else's development proposal or reject it entirely.
 
-Neither represents much sovereignty.
-
-**Computational sovereignty is ultimately about maintaining the capacity to choose, participate, and adapt.**
-
-And that capacity must be developed long before a crisis reveals its absence.
+Neither represents much sovereignty. **Computational sovereignty is ultimately about maintaining the capacity to choose, participate, and adapt.** And that capacity must be developed long before a crisis reveals its absence.
 
 ## The Return We Leave Off the Spreadsheet
 
@@ -73,9 +65,7 @@ That fourth dimension is particularly important.
 
 A fiber-optic network built to connect schools may eventually support research and healthcare. An electrical infrastructure upgrade may create opportunities for advanced manufacturing. A computational facility may establish telecommunications capacity, technical relationships, or workforce capabilities that support future industries.
 
-None of these outcomes is guaranteed. Some infrastructure may be too specialized to repurpose economically. Some projects may deliver little community value while imposing substantial costs.
-
-That's precisely why we need better evaluation frameworks.
+None of these outcomes is guaranteed. Some infrastructure may be too specialized to repurpose economically. Some projects may deliver little community value while imposing substantial costs. That's precisely why we need better evaluation frameworks.
 
 The purpose of Holistic ROI isn't to justify every investment. It's to recognize the full range of returns, risks, and future possibilities before making decisions that may shape a community for decades.
 
@@ -87,13 +77,7 @@ Although artificial intelligence and quantum computing present different technol
 
 In August 2024, the [National Institute of Standards and Technology finalized three principal post-quantum cryptographic standards](https://csrc.nist.gov/projects/post-quantum-cryptography) designed to protect information against future quantum computing threats. NIST recommends that organizations begin transitioning now, recognizing that replacing vulnerable cryptographic systems across the economy will require years of coordinated effort.
 
-Protecting our digital infrastructure requires more than developing new mathematical algorithms. It requires hardware manufacturers, software developers, network operators, cybersecurity professionals, educational institutions, and organizations capable of implementing new security standards across complex systems.
-
-That is an enormous infrastructure and workforce challenge.
-
-And it cannot be addressed exclusively in federal agencies or major technology companies.
-
-National resilience depends on a distributed ecosystem of technical capabilities, including those developed in local communities.
+Protecting our digital infrastructure requires more than developing new mathematical algorithms. It requires hardware manufacturers, software developers, network operators, cybersecurity professionals, educational institutions, and organizations capable of implementing new security standards across complex systems. That is an enormous infrastructure and workforce challenge. And it cannot be addressed exclusively in federal agencies or major technology companies. National resilience depends on a distributed ecosystem of technical capabilities, including those developed in local communities.
 
 For rural regions like Michigan's Eastern Upper Peninsula, this creates an important opportunity to rethink our role in the computational economy.
 
@@ -101,23 +85,17 @@ We may not become major centers for semiconductor manufacturing or artificial in
 
 We can strengthen relationships among schools, community colleges, universities, utilities, broadband providers, and local governments.
 
-And we can evaluate emerging infrastructure investments based on whether they expand our region's ability to participate in future industries rather than simply hosting facilities owned and operated by someone else.
-
-The distinction matters.
+And we can evaluate emerging infrastructure investments based on whether they expand our region's ability to participate in future industries rather than simply hosting facilities owned and operated by someone else. The distinction matters.
 
 A community can have broadband without developing a digital economy. It can host a data center without creating a local technology workforce. It can supply electricity to a cryptocurrency mine without gaining meaningful technical capabilities.
 
-**Infrastructure presence is not the same as community capacity.**
-
-The difference is whether we intentionally connect infrastructure development to education, workforce opportunities, institutional relationships, and long-term community benefits.
+**Infrastructure presence is not the same as community capacity.** The difference is whether we intentionally connect infrastructure development to education, workforce opportunities, institutional relationships, and long-term community benefits.
 
 ## We Need Better Questions, Not Automatic Answers
 
 None of this means communities should welcome every cryptocurrency mining operation or data center.
 
-Energy consumption, environmental impacts, infrastructure costs, and economic risks deserve serious scrutiny. Communities should be able to reject projects that fail to deliver sufficient public value.
-
-But rejection should follow informed evaluation, not substitute for it.
+Energy consumption, environmental impacts, infrastructure costs, and economic risks deserve serious scrutiny. Communities should be able to reject projects that fail to deliver sufficient public value. But rejection should follow informed evaluation, not substitute for it.
 
 Instead of asking only how much electricity a facility will consume or how many jobs it will create, we should also ask what infrastructure it will establish, who will control that infrastructure, whether it can support other applications, and what capabilities the community might develop around it.
 
@@ -133,25 +111,17 @@ The same questions apply to artificial intelligence facilities, energy projects,
 
 I began with a question about Bitcoin miners.
 
-Are we running computational industries out of our communities at the very moment our country needs to strengthen its technological capabilities?
-
-The answer is more complicated than either side of that debate might prefer.
+Are we running computational industries out of our communities at the very moment our country needs to strengthen its technological capabilities? The answer is more complicated than either side of that debate might prefer.
 
 Restricting Bitcoin mining does not automatically weaken national cybersecurity. And hosting computational infrastructure does not automatically strengthen technological sovereignty.
 
 But systematically rejecting emerging infrastructure without understanding its broader potential may limit the capabilities and opportunities available to our communities.
 
-The real issue isn't Bitcoin.
-
-It's whether we understand the relationship between infrastructure, technical capability, community capacity, and national resilience.
+The real issue isn't Bitcoin. It's whether we understand the relationship between infrastructure, technical capability, community capacity, and national resilience.
 
 **America cannot build technological resilience by treating every emerging computational industry as a local nuisance. But neither can we assume that every data center or cryptocurrency mine contributes to national security.**
 
-The challenge is learning how to convert private computational infrastructure into lasting public capability.
-
-That requires better questions, stronger institutions, more intentional partnerships, and a willingness to evaluate investments beyond their immediate business models.
-
-It also requires recognizing that computational sovereignty isn't something we can purchase after a crisis emerges. It's a capacity we develop over time through infrastructure, education, relationships, and governance.
+The challenge is learning how to convert private computational infrastructure into lasting public capability. That requires better questions, stronger institutions, more intentional partnerships, and a willingness to evaluate investments beyond their immediate business models. It also requires recognizing that computational sovereignty isn't something we can purchase after a crisis emerges. It's a capacity we develop over time through infrastructure, education, relationships, and governance.
 
 The infrastructure we reject today may not be the infrastructure we need tomorrow.
 
