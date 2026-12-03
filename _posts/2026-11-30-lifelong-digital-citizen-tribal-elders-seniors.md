@@ -111,7 +111,7 @@ In contexts involving community or cultural knowledge, another question is essen
 
 Individual capabilities tell only part of the story. Suppose an Elder cannot complete a telehealth appointment. It would be easy to conclude that the individual needs additional digital training. But perhaps the broadband connection repeatedly fails. Perhaps the platform is inaccessible. Perhaps the person's device is inadequate. Perhaps account recovery requires another device they do not own. Perhaps instructions are confusing. Perhaps no one is locally available to help.
 
-The **Digital Opportunities Compass** gives us a way to look at the complete environment surrounding the Digital Citizen. It asks what the person is trying to accomplish, what capabilities they already have, what barrier is preventing participation, what resources exist in the community, what relationships could help, and whether the problem is individual, technological, institutional, infrastructural, or some combination.
+The **Digital Opportunities Compass** gives us a way to look at the complete environment surrounding the Digital Citizen (Rhinesmith et al., 2023). It asks what the person is trying to accomplish, what capabilities they already have, what barrier is preventing participation, what resources exist in the community, what relationships could help, and whether the problem is individual, technological, institutional, infrastructural, or some combination.
 
 This changes the orientation from asking what skill a person lacks to asking what needs to change for successful participation to become possible. The difference is fundamental.
 
@@ -148,3 +148,5 @@ That is why aging-adult digital education should not be primarily about teaching
 ### Reference
 
 Hardy, J., Gleason, M., & Battocchio, A. F. (2025). Playing with rural design: Design probe failure & community disconnections. *Proceedings of the 12th International Conference on Communities & Technologies (C&T 2025)*, 339–355. ACM. https://doi.org/10.1145/3742800.3742830
+
+Rhinesmith, C., Dagg, P. R., Bauer, J. M., Byrum, G., & Schill, A. (2023). *Digital opportunities compass: Metrics to monitor, evaluate, and guide broadband and digital equity policy*. Merit Network, Inc. and the Quello Center. https://quello.msu.edu/broadbanddigitalinclusion/do_compass-pdf/
