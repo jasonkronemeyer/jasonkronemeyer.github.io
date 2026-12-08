@@ -113,6 +113,10 @@ AI agents may eventually help people navigate these layers more effectively, but
 
 This is why I see AWS's DuckDB announcements as significant but incomplete [3, 4]. AWS is addressing a critical part of the infrastructure problem: making analytical computation faster, more flexible, and easier to access. The larger challenge is creating systems that help people and machines understand what the resulting information actually means.
 
+![From Data Infrastructure to Knowledge Infrastructure: A conceptual architecture connecting durable storage, metadata, on-demand analytics, semantic context, and institutional capacity.](/assets/images/database-became-a-capability.png)
+
+*Figure 1. From Data Infrastructure to Knowledge Infrastructure.* This conceptual architecture illustrates the evolution from durable data storage and on-demand analytical computation toward semantic context, trustworthy knowledge, and institutional capacity. Technologies such as DuckDB make data easier to query, while metadata, governance, provenance, and shared meaning help people and AI agents interpret the results responsibly. The next challenge is not simply faster analytics, but turning information into understanding that communities and institutions can sustain.
+
 ## Why This Matters for Community Capacity
 
 My interest in these developments is not limited to cloud architecture. The same problems appear in rural communities, school districts, libraries, local governments, community colleges, healthcare organizations, and regional economic development initiatives. These institutions frequently possess valuable information but lack the resources necessary to integrate, analyze, and interpret it.
