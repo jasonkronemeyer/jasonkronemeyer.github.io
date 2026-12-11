@@ -1,6 +1,6 @@
 ---
 layout: post
-status: brainstorming
+status: complete
 title: "From Digital Citizen to Digital Opportunity"
 subtitle: "Aligning an Individualized Competency Model with Michigan’s Digital Equity Plan and the Digital Opportunities Compass"
 author: "Jason F. Kronemeyer, EUPConnect Collaborative"
