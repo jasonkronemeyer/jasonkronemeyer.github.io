@@ -1,6 +1,6 @@
 ---
 layout: post
-status: draft
+status: brief
 author: "Jason F. Kronemeyer"
 title: "A School Reimagined: The Cloverland Training & Technology Center Inches Closer to Reality"
 date: 2026-08-25
@@ -26,6 +26,8 @@ For years, many of us in Michigan's Eastern Upper Peninsula have talked about a 
 The shortage is visible everywhere.
 
 Utilities need lineworkers and substation technicians. Broadband providers need fiber splicers and network technicians. Businesses need skilled information technology professionals. Communities need electricians, low-voltage installers, cybersecurity specialists, and emerging energy technicians.
+
+(CTTC Concept image for connected infrastructure technician pathway)[/assets/images/IMG_4185.png]
 
 The question has never been whether the need exists.
 
