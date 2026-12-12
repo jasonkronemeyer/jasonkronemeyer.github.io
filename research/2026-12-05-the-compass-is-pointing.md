@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: research
 title: "The Compass Is Pointing: From Digital Access to Lifelong Opportunity"
 subtitle: "How rural health transformation connects to a larger vision for our communities"
 date: 2026-12-05
