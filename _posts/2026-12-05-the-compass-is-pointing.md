@@ -21,10 +21,8 @@ excerpt: >-
   see how investments in infrastructure, workforce development,
   education, and healthcare can contribute to lifelong
   opportunity for our communities.
-published: false
+published: true
 ---
-
-# The Compass Is Pointing: From Digital Access to Lifelong Opportunity
 
 *How rural health transformation connects to a larger vision for our communities*
 
@@ -36,7 +34,7 @@ That distinction has become increasingly important as we think about what comes 
 
 ## The Compass Gives Us Direction
 
-Through the EUPConnect Collaborative, we've been developing the Digital Opportunities Compass as a way to think more holistically about community development in an increasingly connected world. The Compass encourages us to look beyond individual technologies or programs and consider how infrastructure, education, workforce development, healthcare, community resources, and human capabilities relate to one another. It asks us to consider not only what we're building, but what those investments make possible.
+Through the EUPConnect Collaborative, we've been applying the Digital Opportunities Compass framework as a way to think more holistically about community development in an increasingly connected world (Rhinesmith et al., 2023). The Compass encourages us to look beyond individual technologies or programs and consider how infrastructure, education, workforce development, healthcare, community resources, and human capabilities relate to one another. It asks us to consider not only what we're building, but what those investments make possible.
 
 Where are the opportunities? What capabilities do people need to pursue them? What resources and relationships already exist within our communities? Where are the gaps? And how can we connect what we know to make better decisions about what comes next?
 
@@ -80,7 +78,7 @@ That's why we're developing a Digital Navigation ontology: a shared model descri
 
 <!-- IMAGE PLACEHOLDER: Replace the path below with the published Digital Navigation Ontology v3.0 diagram. -->
 
-![Proposed Digital Navigation Ontology v3.0 diagram showing a person-centered opportunity pathway, Navigator roles, digital citizenship capabilities, evidence, governance, and the DOIN shared core.](/assets/images/digital-navigation-ontology-v3.png)
+![Proposed Digital Navigation Ontology v3.0 diagram showing a person-centered opportunity pathway, Navigator roles, digital citizenship capabilities, evidence, governance, and the DOIN shared core.](/assets/images/IMG_4332.png)
 
 *Figure 1. Digital Navigation Ontology v3.0: A Person-Centered Model of Digital Opportunity.* This proposed ontology illustrates how Digital Navigators help individuals and communities translate aspirations into meaningful capabilities and opportunities by connecting people with resources, relationships, and support. Built upon the proposed Digital Opportunities Intelligence Network (DOIN), the model integrates digital citizenship capabilities, navigation processes, evidence-based knowledge, and data governance into a shared framework for advancing digital opportunity and community learning.
 
@@ -115,3 +113,7 @@ Digital Health Navigation is one important step. Lifelong learning, open coursew
 **RHAC is the mission before us. The Digital Opportunities Compass helps us understand how that mission connects to the larger journey.**
 
 And if we continue building on our collective strengths, each step can do more than solve today's problem. It can help create tomorrow's opportunities.
+
+## References
+
+Rhinesmith, C., Dagg, P. R., Bauer, J. M., Byrum, G., & Schill, A. (2023). *Digital opportunities compass: Metrics to monitor, evaluate, and guide broadband and digital equity policy* (Version 1.0) [Working paper]. Merit Network, Inc., & Quello Center for Media and Information Policy, Michigan State University. https://quello.msu.edu/divi/wp-content/uploads/2023/02/Digital-Opportunites-Compass-Paper-20220223.pdf
