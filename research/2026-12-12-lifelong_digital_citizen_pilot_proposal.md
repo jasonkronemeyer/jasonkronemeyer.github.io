@@ -1,5 +1,5 @@
 ---
-layout: research
+layout: research-note
 title: "Validating the Lifelong Digital Citizen Model"
 subtitle: "A Community-Grounded, Evidence-Based Pilot Study of Digital Competence, Opportunity, and Participation"
 author: Jason Kronemeyer
@@ -22,7 +22,7 @@ status: draft
 **Proposed duration:** 12 months, with a 9-month accelerated option  
 **Proposed research investment:** $308,000, excluding institutional indirect costs  
 **Initial setting:** Michigan's Eastern Upper Peninsula (EUP), with selected comparison participants  
-**Framework originator:** Jason Kronemeyer, EUPConnect Collaborative; research fellow listed by the Quello Center, Michigan State University  
+**Framework originator:** Jason Kronemeyer, EUPConnect Collaborative; research fellow at the Quello Center, Michigan State University  
 **Potential collaborators:** Quello Center at Michigan State University; Merit Network; Phillip Olla, University of Detroit Mercy; Morgan Vigil-Hayes, Michigan State University and its Locally-Owned and Managed Systems (LOOM) Lab; regional academic and community partners  
 **Status:** Partnership-development draft; no institutional participation or funding commitment is implied.
 
@@ -32,7 +32,7 @@ Digital connectivity is essential to education, healthcare, employment, financia
 
 Research by Keith N. Hampton, Gabriel E. Hales, and Johannes M. Bauer at Michigan State University's Quello Center, in collaboration with Merit Network and Michigan school districts, has connected broadband access and digital skills to educational experiences and outcomes. The Digital Opportunities Compass further situates skills within connectivity, applications, governance, contexts, and outcomes. Phillip Olla's work on human–AI interaction, digital health, and instructional evaluation helps explain how technology-mediated capabilities may be developed and observed. Morgan Vigil-Hayes's research on rural and Indigenous community networks, participatory design, and community knowledge adds a crucial consideration: competence is demonstrated in social and cultural settings whose priorities and governance arrangements matter. [1–8]
 
-The proposed **Lifelong Digital Citizen Model**, developed by Jason Kronemeyer, identifies eight foundational capabilities: **CONNECT, IDENTIFY, NAVIGATE, COMMUNICATE, CREATE, EVALUATE, PROTECT, and PARTICIPATE**. It proposes that these capabilities can provide a durable organizing structure across the lifespan, even as technologies, tasks, assistance conditions, and contexts change. This is a hypothesis requiring validation, not an established scientific result.
+The proposed **Lifelong Digital Citizen Model**, being developed by Jason Kronemeyer, identifies eight foundational capabilities: **CONNECT, IDENTIFY, NAVIGATE, COMMUNICATE, CREATE, EVALUATE, PROTECT, and PARTICIPATE**. It proposes that these capabilities can provide a durable organizing structure across the lifespan, even as technologies, tasks, assistance conditions, and contexts change. This is a hypothesis requiring validation, not an established scientific result.
 
 This 12-month pilot will examine conceptual clarity, content coverage, community relevance, assessment feasibility, preliminary scoring reliability, and the influence of contextual conditions. The primary outputs will be a refined competency specification, a candidate performance-based assessment, a governance-aware evidence model, and a protocol for a larger validation study. The pilot will not claim full psychometric validation, lifespan generalizability, or instructional effectiveness.
 
