@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: research
 title: "Validating the Lifelong Digital Citizen Model"
 subtitle: "A Community-Grounded, Evidence-Based Pilot Study of Digital Competence, Opportunity, and Participation"
 author: Jason Kronemeyer
