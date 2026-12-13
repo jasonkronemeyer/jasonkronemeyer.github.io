@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: post
 title: "Evidence-Aware, Community-Governed Knowledge Federation"
 subtitle: "Academic Collaboration Brief for the Digital Opportunities Intelligence Network"
 author: Jason Kronemeyer
