@@ -12,8 +12,8 @@ As part of my commitment to **Learning in Public**, I use a small set of status 
 
 The taxonomy is intentionally split between two layers:
 
-- **Maturity labels** describe where the work sits in my process: Proposed, Research, Draft, Review, Updated, or no label for published/stable.
-- **Format labels** describe the kind of post it is: Brief, Op-Ed, Series, Tutorial, or Analysis.
+- **Maturity labels** describe where the work sits in my process: Proposed, Brainstorming, Research, Draft, Review, Complete, Updated, or no label for published/stable content.
+- **Format labels** describe the kind of post it is: Brief, Op-Ed, Series, Tutorial, Analysis, or Story.
 
 ### 💭 Proposed
 <span style="background-color: #f3e5f5; color: #4a148c; padding: 4px 12px; border-radius: 3px; font-size: 0.9em; font-weight: 500;">💭 PROPOSED</span>
@@ -23,6 +23,17 @@ The taxonomy is intentionally split between two layers:
 **What to expect:** An early concept that may be explored, revised, or set aside before research or drafting starts.
 
 **Why I use this status:** Proposed work makes possible future directions visible without implying that they are already underway.
+
+---
+
+### 💡 Brainstorming
+<span style="background-color: #ede7f6; color: #4527a0; padding: 4px 12px; border-radius: 3px; font-size: 0.9em; font-weight: 500;">💡 BRAINSTORMING</span>
+
+**What it means:** I'm actively exploring an idea through open questions, rough connections, and early possibilities.
+
+**What to expect:** Exploratory thinking that is taking shape but may change substantially before focused research or drafting.
+
+**How it differs from Proposed:** A proposed idea is being considered; brainstorming means active exploration has started.
 
 ---
 
@@ -56,6 +67,15 @@ The taxonomy is intentionally split between two layers:
 **What to expect:** Near-final quality. The structure is solid, arguments are developed, and I'm making last-pass improvements. Minor edits may still occur.
 
 **Why I share at this stage:** Review-stage posts are ready for careful reading. If you're researching similar topics, this content is stable enough to reference.
+
+---
+
+### ✅ Complete
+<span style="background-color: #e8f5e9; color: #1b5e20; padding: 4px 12px; border-radius: 3px; font-size: 0.9em; font-weight: 500;">✅ COMPLETE</span>
+
+**What it means:** The work is finished and ready to publish or use as a stable reference. It may already be published.
+
+**What to expect:** A finished piece rather than work still in progress. Use this status when you want to explicitly mark completion; published, stable content can also omit a status.
 
 ---
 
@@ -125,6 +145,15 @@ The taxonomy is intentionally split between two layers:
 
 ---
 
+### 📖 Story
+<span style="background-color: #e8eaf6; color: #283593; padding: 4px 12px; border-radius: 3px; font-size: 0.9em; font-weight: 500;">📖 STORY</span>
+
+**What it means:** A personal reflection grounded in experience, learning, or a journey.
+
+**What to expect:** A first-person account that shares perspective and lessons learned rather than functioning primarily as a tutorial or formal analysis.
+
+---
+
 ## The Philosophy Behind This System
 
 This status system reflects my belief that **knowledge development is iterative and collaborative**. By showing where each piece of content sits in my thinking process, I'm inviting you into the laboratory rather than just presenting finished products.
@@ -138,7 +167,7 @@ This status system reflects my belief that **knowledge development is iterative 
 
 ### Posts Without Status Labels
 
-Posts without any status label are considered **published and stable**. They represent my current best understanding on a topic, though I remain open to revising them if new evidence or insights emerge.
+Posts without any status label are considered **published and stable**. They represent my current best understanding on a topic, though I remain open to revising them if new evidence or insights emerge. Use `complete` when you want to explicitly mark that a piece is finished; a status is not required for published content.
 
 ---
 
