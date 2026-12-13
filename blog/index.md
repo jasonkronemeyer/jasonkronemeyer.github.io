@@ -41,6 +41,8 @@ This is where I share discoveries, challenges, and insights from the frontier of
       {% if post.status == "series" %}<span style="background-color: #3f51b5; color: #fff; padding: 2px 8px; border-radius: 3px; font-size: 0.75em; margin-left: 8px;">📚 SERIES</span>{% endif %}
       {% if post.status == "tutorial" %}<span style="background-color: #009688; color: #fff; padding: 2px 8px; border-radius: 3px; font-size: 0.75em; margin-left: 8px;">🛠️ TUTORIAL</span>{% endif %}
       {% if post.status == "analysis" %}<span style="background-color: #0277bd; color: #fff; padding: 2px 8px; border-radius: 3px; font-size: 0.75em; margin-left: 8px;">📊 ANALYSIS</span>{% endif %}
+      {% if post.status == "proposed" %}<span style="background-color: #7b1fa2; color: #fff; padding: 2px 8px; border-radius: 3px; font-size: 0.75em; margin-left: 8px;">📌 PROPOSED</span>{% endif %}
+      {% if post.status == "published" %}<span style="background-color: #388e3c; color: #fff; padding: 2px 8px; border-radius: 3px; font-size: 0.75em; margin-left: 8px;">📰 PUBLISHED</span>{% endif %}
       {% if post.status == "story" %}<span style="background-color: #795548; color: #fff; padding: 2px 8px; border-radius: 3px; font-size: 0.75em; margin-left: 8px;">📖 STORY</span>{% endif %}
     </h3>
     <p class="post-meta">
