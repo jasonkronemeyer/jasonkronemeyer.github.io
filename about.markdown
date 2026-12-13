@@ -111,6 +111,8 @@ My work focuses on **advanced communications systems and intelligent building te
 
 Technical expertise must be paired with ethical responsibility and thoughtful reflection. My work is informed by ongoing consideration of bias, fairness, and the broader societal impact of the tools and analyses I create. I believe that every line of code, every model, and every project can shape the world in positive or negative ways. With this awareness, I strive to act conscientiously—balancing innovation with care, and always seeking to ensure that my contributions benefit not just individuals, but society as a whole while doing no harm.
 
+Compare typefaces and readability considerations on the [accessible font samples page](/about/font-accessibility-samples/).
+
 ## Get In Touch
 
 If your work touches education, digital equity, data science, community development, or smart infrastructure, I welcome the conversation. I value practical collaboration, shared learning, and projects that create measurable community impact.
