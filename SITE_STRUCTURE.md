@@ -47,7 +47,7 @@ jasonkronemeyer.github.io/
 │   └── research.html
 ├── _includes/               # Reusable components
 ├── _site/                   # Generated site (gitignored, check for actual URLs)
-├── assets/                  # CSS, images, etc.
+├── assets/                  # Images, CSS, etc.
 ├── images/                  # Image assets
 ├── maps/                    # Map-related content
 ├── notes/                   # General notes
@@ -71,17 +71,24 @@ categories: [category1, category2, category3]
 
 ### Optional Fields
 ```yaml
-status: research          # draft | research | brief | complete
+status: research # proposed | brainstorming | research | draft | review | complete | updated | brief | op-ed | series | tutorial | analysis | story
 tags: [tag1, tag2]       # Tags for organization (don't affect URL)
 excerpt: "Short description"
 description: "Meta description for SEO"
 ```
 
 ### Status Field Convention
-- `draft` - Initial working draft
-- `research` - Research and development phase
-- `brief` - Brief summary or overview
-- `complete` - Finished, ready for publication
+- `proposed` - An idea being considered; development has not begun
+- `brainstorming` - Active exploration through open questions and early connections
+- `research` - Actively gathering sources and exploring ideas
+- `draft` - A working version that is still evolving
+- `review` - Content complete and undergoing final review
+- `complete` - Finished and ready to publish or use as a stable reference
+- `updated` - Previously published content revised with new insights or information
+- `brief`, `op-ed`, `series`, `tutorial`, `analysis`, `story` - Format labels describing the kind of post
+- No status - Published and stable; use `complete` when explicitly marking a finished piece
+
+For the full descriptions and visual labels, see the [Content Status Guide](/about/status-guide/).
 
 ## Common Workflows
 
@@ -107,7 +114,7 @@ description: "Meta description for SEO"
 2. Find actual path: `find _site -name "*Post-Title*"`
 3. Copy the path after `_site/` and use in link
 
-### Building and Testing Locally
+## Building and Testing Locally
 ```bash
 # Serve locally with drafts
 bundle exec jekyll serve --drafts
@@ -199,4 +206,4 @@ find _site -name "*.html" -exec grep -l "404" {} \;
 
 ---
 
-*Last updated: November 21, 2025*
+*Last updated: December 13, 2026*
