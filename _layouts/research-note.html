@@ -9,8 +9,8 @@ layout: default
       <strong>💭 PROPOSED:</strong> This idea is being considered; development has not begun.
     </div>
     {% elsif page.status == "brainstorming" %}
-    <div class="status-banner" style="background-color: #f3e5f5; border: 2px solid #7b1fa2; padding: 10px; margin-bottom: 20px; border-radius: 5px;">
-      <strong>💡 BRAINSTORMING:</strong> Thinking in progress — open questions, rough connections, and ideas still taking shape.
+    <div class="status-banner" style="background-color: #ede7f6; border: 2px solid #673ab7; padding: 10px; margin-bottom: 20px; border-radius: 5px;">
+      <strong>💡 BRAINSTORMING:</strong> Exploring open questions and rough connections as the idea takes shape.
     </div>
     {% elsif page.status == "research" %}
     <div class="status-banner" style="background-color: #fff4e6; border: 2px solid #ff9800; padding: 10px; margin-bottom: 20px; border-radius: 5px;">
@@ -23,6 +23,10 @@ layout: default
     {% elsif page.status == "review" %}
     <div class="status-banner" style="background-color: #e3f2fd; border: 2px solid #2196f3; padding: 10px; margin-bottom: 20px; border-radius: 5px;">
       <strong>📋 IN REVIEW:</strong> Draft complete, refining for publication.
+    </div>
+    {% elsif page.status == "complete" %}
+    <div class="status-banner" style="background-color: #e8f5e9; border: 2px solid #2e7d32; padding: 10px; margin-bottom: 20px; border-radius: 5px;">
+      <strong>✅ COMPLETE:</strong> Finished and ready to publish or use as a stable reference.
     </div>
     {% elsif page.status == "op-ed" %}
     <div class="status-banner" style="background-color: #fff3e0; border: 2px solid #ff6f00; padding: 10px; margin-bottom: 20px; border-radius: 5px;">
