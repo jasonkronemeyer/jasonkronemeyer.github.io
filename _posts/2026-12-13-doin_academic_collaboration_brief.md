@@ -21,8 +21,6 @@ tags:
 excerpt: "An invitation to academic collaborators to evaluate evidence preservation, semantic fidelity, and community governance across open knowledge infrastructures."
 ---
 
-# Evidence-Aware, Community-Governed Knowledge Federation
-
 ## Academic Collaboration Brief for the Digital Opportunities Intelligence Network (DOIN)
 
 **Research concept lead:** Jason Kronemeyer  
