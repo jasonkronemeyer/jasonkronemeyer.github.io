@@ -5,7 +5,11 @@ layout: default
 <article class="post">
 
   <header class="post-header">
-    {% if page.status == "brainstorming" %}
+    {% if page.status == "proposed" %}
+    <div class="status-banner" style="background-color: #f3e5f5; border: 2px solid #7b1fa2; padding: 10px; margin-bottom: 20px; border-radius: 5px;">
+      <strong>💭 PROPOSED:</strong> This idea is being considered; development has not begun.
+    </div>
+    {% elsif page.status == "brainstorming" %}
     <div class="status-banner" style="background-color: #f3e5f5; border: 2px solid #7b1fa2; padding: 10px; margin-bottom: 20px; border-radius: 5px;">
       <strong>💡 BRAINSTORMING:</strong> Thinking in progress — open questions, rough connections, and ideas still taking shape.
     </div>
