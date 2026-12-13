@@ -12,8 +12,19 @@ As part of my commitment to **Learning in Public**, I use a small set of status 
 
 The taxonomy is intentionally split between two layers:
 
-- **Maturity labels** describe where the work sits in my process: Research, Draft, Review, Updated, or no label for published/stable.
+- **Maturity labels** describe where the work sits in my process: Proposed, Research, Draft, Review, Updated, or no label for published/stable.
 - **Format labels** describe the kind of post it is: Brief, Op-Ed, Series, Tutorial, or Analysis.
+
+### 💭 Proposed
+<span style="background-color: #f3e5f5; color: #4a148c; padding: 4px 12px; border-radius: 3px; font-size: 0.9em; font-weight: 500;">💭 PROPOSED</span>
+
+**What it means:** This idea is being considered as a possible post or project, but development has not begun.
+
+**What to expect:** An early concept that may be explored, revised, or set aside before research or drafting starts.
+
+**Why I use this status:** Proposed work makes possible future directions visible without implying that they are already underway.
+
+---
 
 ### 🔍 Research
 <span style="background-color: #ff9800; color: #fff; padding: 4px 12px; border-radius: 3px; font-size: 0.9em; font-weight: 500;">🔍 RESEARCH</span>
