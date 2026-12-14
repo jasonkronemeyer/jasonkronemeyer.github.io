@@ -1,5 +1,6 @@
 ---
 layout: post
+status: op-ed
 title: "The Power of Connection: Why Our Communities Need Network Weavers"
 description: "Why network weaving, rooted in the work of June Holley and Valdis Krebs, matters for rural community capacity and collaboration."
 author: Jason Kronemeyer
