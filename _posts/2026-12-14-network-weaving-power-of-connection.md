@@ -46,7 +46,7 @@ One of the most important lessons from network science is that the relationships
 
 This research helps explain something I have come to appreciate through community collaboration: **the greatest opportunities do not always emerge from bringing together people who already think alike.** They often emerge when people with different experiences, disciplines, and perspectives discover a shared purpose. I sometimes describe this as bringing together *birds of unlike feathers*.
 
-[image depicting the birds of unlike feathers principal](assets/images/2026-12-10-bout-image.png)
+![image depicting the birds of unlike feathers principal](assets/images/2026-12-10-bout-image.png)
 
 A school superintendent, a tribal community leader, a healthcare professional, a telecommunications engineer, a librarian, and a small-business owner may approach community challenges from very different perspectives. Yet each may possess knowledge, relationships, and capabilities that the others lack. Their differences are not necessarily obstacles to collaboration. They can become its greatest strengths.
 
