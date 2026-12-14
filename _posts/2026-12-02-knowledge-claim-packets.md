@@ -1,6 +1,6 @@
 ---
 layout: post
-status: brainstorming 
+status: proposed
 title: "Knowledge Claim Packets: Connecting What We Know to Why We Believe It"
 date: 2026-12-02
 author: Jason Kronemeyer
