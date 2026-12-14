@@ -45,7 +45,7 @@ The National Science Foundation's **Open Knowledge Network (NSF OKN)** makes thi
 
 Community governance and Tribal sovereignty are related but distinct. Community governance may arise through organizational policies, collaborative agreements, and participatory processes. Tribal Data Sovereignty concerns the inherent authority of Indigenous Peoples and sovereign Tribal Nations over data and knowledge relating to their peoples, territories, resources, and collective interests [1, 2]. It should not be reduced to conventional institutional ownership, privacy protection, or consent management. This brief therefore treats sovereign governance as a testable property of federated knowledge infrastructure, not as a supplementary policy requirement.
 
-This brief also proposes a design principle for DOIN, offered as an original working hypothesis and not as an established Indigenous governance framework: **Federation Without Dispossession**. *Participation in shared knowledge infrastructure should not require sovereign communities to surrender governing authority, unrestricted access to source information, or control over permitted downstream uses.* Whether this principle can be realized with existing open standards is what the study will examine.
+This brief introduces **Federation Without Dispossession** as a proposed DOIN design principle, informed by Indigenous Data Sovereignty scholarship [1, 2] and intended for further research and refinement. It is not presented as an established Indigenous governance framework. *Participation in shared knowledge infrastructure should not require sovereign communities to surrender governing authority, unrestricted access to source information, or control over permitted downstream uses.* Whether this principle can be realized with existing open standards is what the study will examine.
 
 ## Scholarly contribution and research positioning
 
@@ -239,7 +239,7 @@ We invite researchers and institutions interested in knowledge representation, t
 
 ## Glossary
 
-Terms marked *(proposed DOIN term)* are original to this proposal and are not established concepts.
+Terms marked *(proposed DOIN term)* represent working terminology used in this research proposal. Their inclusion does not establish originality or priority over related concepts in existing scholarship.
 
 | Term | Working definition |
 |---|---|
@@ -273,8 +273,8 @@ Terms marked *(proposed DOIN term)* are original to this proposal and are not es
 | **Sovereign Authority** | The governing authority exercised by a sovereign nation, distinct from ordinary institutional ownership or administrative control. |
 | **Policy Enforcement** | Technical and organizational mechanisms used to implement access and usage restrictions. |
 | **Governance Provenance** | Information documenting the origins, authority, modifications, and applicability of governance policies. *(proposed DOIN term as applied here)* |
-| **Sovereign Knowledge Federation** | A proposed approach to federated knowledge exchange that preserves the authority of participating sovereign governing entities. *(proposed DOIN term)* |
-| **Federation Without Dispossession** | A proposed DOIN design principle under which participation in shared knowledge infrastructure does not require surrendering sovereign governing authority. *(proposed DOIN term)* |
+| **Sovereign Knowledge Federation** | A proposed DOIN research formulation examining federated knowledge exchange that preserves the governing authority of participating sovereign entities. It builds upon established Indigenous Data Sovereignty principles and existing approaches to federated data governance. *(proposed DOIN term)* |
+| **Federation Without Dispossession** | A proposed DOIN design principle under which participation in shared knowledge infrastructure does not require surrendering sovereign governing authority or unrestricted control over governed information. The principle is informed by established Indigenous Data Sovereignty scholarship. *(proposed DOIN term)* |
 
 ## Selected public references
 
@@ -303,4 +303,4 @@ Terms marked *(proposed DOIN term)* are original to this proposal and are not es
 23. W3C. [SKOS Reference](https://www.w3.org/TR/skos-reference/).
 24. [OKN Registry Contribution Guidance](https://registry.okn.us/registry/contribute/).
 
-*Research status and attribution: CDI and DOIN are developing concepts associated with Jason Kronemeyer's work; KCP is his proposed framework, as are Sovereign Knowledge Federation and Federation Without Dispossession. The study, thresholds, collaborators, and outputs are prospective. This brief does not assert NSF sponsorship or participation in the OKN, and it does not assert the participation, authorization, or endorsement of any Tribal Nation or Indigenous organization.*
+*Research status and attribution: CDI and DOIN are developing research initiatives associated with Jason Kronemeyer's work. The Knowledge Claim Packet (KCP) is a proposed research construct within that work. Sovereign Knowledge Federation and Federation Without Dispossession are proposed DOIN formulations informed by established Indigenous Data Sovereignty scholarship, the CARE Principles for Indigenous Data Governance, and existing research on federated data governance. No claim of originality over those foundational concepts is intended. The study, thresholds, collaborators, and outputs are prospective. This brief does not assert NSF sponsorship or participation in the OKN, and it does not assert the participation, authorization, or endorsement of any Tribal Nation or Indigenous organization.*
