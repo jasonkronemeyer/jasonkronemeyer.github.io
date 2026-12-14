@@ -1,4 +1,5 @@
 ---
+layout: research
 title: "DOINetwork and DOINetwork Labs: Proposed GitHub Organization Profiles"
 status: proposed
 author: Jason Kronemeyer
