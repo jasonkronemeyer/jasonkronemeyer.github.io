@@ -12,17 +12,17 @@ As part of my commitment to **Learning in Public**, I use a small set of status 
 
 The taxonomy is intentionally split between two layers:
 
-- **Maturity labels** describe where the work sits in my process: Proposed, Brainstorming, Research, Draft, Review, Complete, Updated, or no label for published/stable content.
+- **Maturity labels** describe where the work sits in my process: Proposed – Open for Review, Brainstorming, Research, Draft, Review, Complete, Updated, or no label for published/stable content.
 - **Format labels** describe the kind of post it is: Brief, Op-Ed, Series, Tutorial, Analysis, or Story.
 
-### 💭 Proposed
-<span style="background-color: #f3e5f5; color: #4a148c; padding: 4px 12px; border-radius: 3px; font-size: 0.9em; font-weight: 500;">💭 PROPOSED</span>
+### 💭 Proposed – Open for Review
+<span style="background-color: #f3e5f5; color: #4a148c; padding: 4px 12px; border-radius: 3px; font-size: 0.9em; font-weight: 500;">💭 PROPOSED – OPEN FOR REVIEW</span>
 
-**What it means:** This idea is being considered as a possible post or project, but development has not begun.
+**What it means:** This proposal is documented and shared for feedback. It is not final and has not been implemented. (In front matter, use `status: proposed`.)
 
-**What to expect:** An early concept that may be explored, revised, or set aside before research or drafting starts.
+**What to expect:** A written plan or design that may change based on review comments before it is finalized.
 
-**Why I use this status:** Proposed work makes possible future directions visible without implying that they are already underway.
+**Why I use this status:** It makes possible future directions visible and invites input without implying the work is underway or finished.
 
 ---
 
@@ -33,7 +33,7 @@ The taxonomy is intentionally split between two layers:
 
 **What to expect:** Exploratory thinking that is taking shape but may change substantially before focused research or drafting.
 
-**How it differs from Proposed:** A proposed idea is being considered; brainstorming means active exploration has started.
+**How it differs from Proposed – Open for Review:** A proposal is already written up for review; brainstorming means active exploration has started.
 
 ---
 
