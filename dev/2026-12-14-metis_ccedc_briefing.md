@@ -21,9 +21,10 @@ excerpt: "A community-focused overview of the proposed Metis data center, its po
 
 # Community Briefing
 ## Proposed Metis Technology Group Data Center
-### Kincheloe Area, Chippewa County, Michigan
+### CCEDC Industrial Park, Kincheloe Area, Chippewa County, Michigan
+#### This briefing summarizes a Metis Technology Group presentation to the Kinross Charter Township Planning and Zoning Board, as the township develops zoning ordinances addressing data centers through special land-use review.
 
-**Draft for community information and discussion | December 2026**
+**Briefing for community information and discussion | December 2026**
 
 The proposed development of a data center in Chippewa County represents a potentially significant private investment in the Eastern Upper Peninsula. Metis Technology Group has presented preliminary plans for a new facility in the Kincheloe industrial area, along with information about electrical infrastructure, water use, environmental safeguards, employment opportunities, and potential benefits to local governments and residents.
 
@@ -35,7 +36,7 @@ This briefing is based on photographed slides from a Metis Technology Group comm
 
 ## 1. What is being proposed?
 
-Metis Technology Group is exploring construction of a purpose-built data center in the Kincheloe industrial area of Chippewa County, within the broader Kinross Charter Township area.
+Metis Technology Group is exploring construction of a purpose-built data center in the Chippewa County Economic Development Corporation's (CCEDC) industrial park in the Kincheloe area of Chippewa County, within Kinross Charter Township.
 
 A data center is a specialized facility containing computing equipment, networking systems, electrical infrastructure, and cooling equipment. Such facilities support digital services used by businesses, governments, institutions, and individuals.
 
@@ -65,7 +66,7 @@ Metis describes Chippewa County as an opportunity to bring technology investment
 
 The proposed location offers an industrial setting, potential access to electrical infrastructure, and separation from residential neighborhoods.
 
-The developer has acknowledged constructive engagement with Cloverland Electric Cooperative and the Chippewa County Economic Development Corporation, including Chris Olson.
+The developer has acknowledged constructive engagement with Cloverland Electric Cooperative and the Chippewa County Economic Development Corporation.
 
 The presentation describes these relationships as part of an effort to establish a mutually beneficial, long-term partnership.
 
@@ -235,6 +236,8 @@ The Eastern Upper Peninsula has extensive experience bringing organizations toge
 
 A practical next step would be to develop a publicly accessible project information package containing the preliminary site plan, completed technical studies, utility arrangements, environmental findings, fiscal analysis, and proposed community-benefit commitments. The community should have opportunities to review the information, ask questions, and receive documented responses before consequential decisions are made. Any commitments should be specific enough to measure and durable enough to remain meaningful over the life of the project.
 
+The Metis presentation summarized in this briefing was made to the Kinross Charter Township Planning and Zoning Board. The township is actively working on zoning ordinances that would address data centers through special land-use review. This process is an opportunity to establish how such facilities are evaluated and what standards apply if they are allowed, rather than treating the issue as a simple choice between accepting a proposal as presented and shutting off future opportunity. Thoughtful, adaptable standards can protect community interests while avoiding unnecessary barriers to future generations' ability to pursue appropriate economic and infrastructure opportunities.
+
 ## Conclusion: An opportunity that deserves careful evaluation
 
 The proposed Metis Technology Group data center could represent a significant new investment in Chippewa County. Its potential benefits include construction activity, permanent employment, workforce development, local contracting opportunities, and additional public revenue. The developer has also presented intentions to protect utility members, minimize water consumption, control noise, and manage environmental impacts. These are important starting points, but the community will ultimately need evidence that the project can deliver on those intentions.
@@ -245,4 +248,4 @@ The central question is not simply whether a data center can be built in the Kin
 
 ---
 
-*Source and status note: This briefing is based on 20 photographs of selected slides from a Metis Technology Group presentation supplied for review. Statements attributed to Metis represent information presented by the developer and have not been independently verified. Financial figures are preliminary or illustrative unless otherwise stated. The briefing does not establish that the project has received financing, permits, or final approval.*
+*Source and status note: This briefing is based on 20 photographs of selected slides from a Metis Technology Group presentation to the Kinross Charter Township Planning and Zoning Board. Statements attributed to Metis represent information presented by the developer and have not been independently verified. Financial figures are preliminary or illustrative unless otherwise stated. The briefing does not establish that the project has received financing, permits, or final approval.*
