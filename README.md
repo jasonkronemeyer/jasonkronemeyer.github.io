@@ -98,6 +98,8 @@ As I advance in technology and data science, I recognize that technical expertis
 
 ## 🛠️ Build & CI notes
 
+For literal dollar amounts in Markdown, use three backslashes before the dollar sign, for example `\\\$150`. Markdown consumes the first escape, leaving `\$` for MathJax to render as a literal dollar sign instead of an inline math delimiter.
+
 If you use `jekyll-diagrams` (Mermaid) the plugin requires Puppeteer/Chromium to render diagrams during the build. Common issues and solutions:
 
 - Use the same Node version as CI before local builds:
