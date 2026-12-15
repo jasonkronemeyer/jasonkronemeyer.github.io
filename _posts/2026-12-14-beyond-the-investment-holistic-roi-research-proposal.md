@@ -31,7 +31,7 @@ This is a research proposal—not an endorsement, opposition statement, engineer
 {% endcapture %}
 {% include callout.html type="info" title="Proposal status" content=proposal_status %}
 
-The accompanying [community briefing](https://www.jasonkronemeyer.com/dev/metis_chippewa_community_briefing.html) summarizes preliminary developer information, including a proposed 10 megawatts of information technology capacity and construction estimates around \\\$151.2 million, with a separate \\\$175 million planning scenario. Those figures are preliminary representations, not an independently verified budget or operating commitment. They establish the scale of the questions to investigate, not the answers.
+The accompanying [community briefing](https://www.jasonkronemeyer.com/dev/2026-12-14-metis_ccedc_briefing.html) summarizes preliminary developer information, including a proposed 10 megawatts of information technology capacity and construction estimates around \\\$151.2 million, with a separate \\\$175 million planning scenario. Those figures are preliminary representations, not an independently verified budget or operating commitment. They establish the scale of the questions to investigate, not the answers.
 
 ## The research problem
 
@@ -127,7 +127,7 @@ Holistic ROI asks not only what gets built, spent, and earned, but what people a
 
 ## Sources and methodological notes
 
-- Jason Kronemeyer, [*Community Briefing: Proposed Metis Technology Group Data Center*](https://www.jasonkronemeyer.com/dev/metis_chippewa_community_briefing.html). Primary case-study briefing. Its account of the developer presentation and illustrative figures should be treated as preliminary, not independently verified project outcomes.
+- Jason Kronemeyer, [*Community Briefing: Proposed Metis Technology Group Data Center*](https://www.jasonkronemeyer.com/dev/2026-12-14-metis_ccedc_briefing.html). Primary case-study briefing. Its account of the developer presentation and illustrative figures should be treated as preliminary, not independently verified project outcomes.
 - Jason Kronemeyer, [*The Return We Leave Off the Spreadsheet*](https://www.jasonkronemeyer.com/infrastructure/economic%20development/community%20capacity/broadband/public%20infrastructure/2026/11/21/the-return-we-leave-off-the-spreadsheet.html). Related development of the Holistic ROI framework.
 - Jason Kronemeyer, [*Computational Sovereignty: The Infrastructure We Reject Today May Be the Capability We Need Tomorrow*](https://www.jasonkronemeyer.com/digital%20opportunity/infrastructure/cybersecurity/economic%20development/2026/12/03/computational-sovereignty.html). Related conceptual context for local computational capability.
 
