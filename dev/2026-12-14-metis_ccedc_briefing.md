@@ -16,7 +16,6 @@ tags:
   - data center
   - Cloverland Electric Cooperative
   - community briefing
-status: draft
 excerpt: "A community-focused overview of the proposed Metis data center, its potential benefits and impacts, and the questions that remain before decisions are made."
 ---
 
@@ -48,11 +47,11 @@ The developer has indicated that the facility's design would be refined followin
 
 ## 2. How large is the proposed investment?
 
-Metis has presented a preliminary construction cost estimate of approximately **$151.2 million** for the 10 MW facility.
+Metis has presented a preliminary construction cost estimate of approximately **\\\$151.2 million** for the 10 MW facility.
 
-A separate illustration uses $175 million as an alternative construction estimate. These figures represent different preliminary scenarios and should not be added together.
+A separate illustration uses \\\$175 million as an alternative construction estimate. These figures represent different preliminary scenarios and should not be added together.
 
-For property-tax discussions, Metis used a hypothetical private capital investment of $150 million.
+For property-tax discussions, Metis used a hypothetical private capital investment of \\\$150 million.
 
 These are substantial figures for a rural community. However, construction expenditures do not translate directly into taxable property value, permanent employment, or local economic benefits.
 
@@ -196,15 +195,15 @@ A transparent procurement and reporting process would help distinguish anticipat
 
 Metis presents an illustrative calculation of potential property-tax revenue for Kinross Charter Township.
 
-Using a hypothetical $150 million capital investment, the presentation assumes a real-estate market value of $50 million to $100 million and taxable value equal to 50% of that amount.
+Using a hypothetical \\\$150 million capital investment, the presentation assumes a real-estate market value of $50 million to \\\$100 million and taxable value equal to 50% of that amount.
 
 Applying a township-only millage rate of 9.8349 mills produces the following estimates:
 
 | Period | Illustrative township revenue |
 |---|---:|
-| Annual | $246,000–$492,000 |
-| 10 years | $2.5 million–$4.9 million |
-| 20 years | $4.9 million–$9.8 million |
+| Annual | \\\$246,000–\\\$492,000 |
+| 10 years | \\\$2.5 million–\\\$4.9 million |
+| 20 years | \\\$4.9 million–\\\$9.8 million |
 
 These are not confirmed tax projections. Actual revenues would depend on property assessments, taxable-value rules, exemptions, abatements, incentives, and applicable tax rates. Additional public revenues could arise from permits, inspections, and utility connections.
 
