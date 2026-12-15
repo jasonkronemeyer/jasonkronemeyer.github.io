@@ -206,83 +206,43 @@ Applying a township-only millage rate of 9.8349 mills produces the following est
 | 10 years | $2.5 million–$4.9 million |
 | 20 years | $4.9 million–$9.8 million |
 
-These are not confirmed tax projections.
+These are not confirmed tax projections. Actual revenues would depend on property assessments, taxable-value rules, exemptions, abatements, incentives, and applicable tax rates. Additional public revenues could arise from permits, inspections, and utility connections.
 
-Actual revenues would depend on property assessments, taxable-value rules, exemptions, abatements, incentives, and applicable tax rates.
-
-Additional public revenues could arise from permits, inspections, and utility connections.
-
-At the same time, local governments may incur costs associated with planning, infrastructure, public safety, administration, and other services.
-
-The appropriate measure of fiscal benefit is therefore not simply gross tax revenue. It is the **net public benefit after accounting for incentives, expenditures, obligations, and risks**.
+At the same time, local governments may incur costs associated with planning, infrastructure, public safety, administration, and other services. The appropriate measure of fiscal benefit is therefore not simply gross tax revenue. It is the **net public benefit after accounting for incentives, expenditures, obligations, and risks**.
 
 An independent fiscal-impact assessment would help residents and local officials understand that distinction.
 
 ## 11. What benefits could the community receive?
 
-The proposed facility presents several potential opportunities for Chippewa County and the broader Eastern Upper Peninsula.
+The proposed facility presents several potential opportunities for Chippewa County and the broader Eastern Upper Peninsula. A major private investment could expand the region's industrial tax base, generate construction activity, create specialized employment, and support new relationships between industry and educational institutions. Project-funded electrical improvements could also provide value if they strengthen infrastructure available to other users and future developments. The presence of a technology-intensive facility could create workforce-development opportunities and introduce residents to career paths that are not currently well represented in the regional economy.
 
-A major private investment could expand the region's industrial tax base, generate construction activity, create specialized employment, and support new relationships between industry and educational institutions.
-
-Project-funded electrical improvements could also provide value if they strengthen infrastructure available to other users and future developments.
-
-The presence of a technology-intensive facility could create opportunities for workforce development and help introduce residents to career paths that are not currently well represented in the regional economy.
-
-However, these outcomes should not be assumed.
-
-A data center does not automatically improve broadband access for residents, provide local businesses with cloud services, or create a substantial technology workforce simply because it operates nearby.
-
-Those outcomes would require deliberate partnerships, investment, and measurable commitments.
-
-The strongest community benefit would come from connecting the project to the region's existing educational, workforce, infrastructure, and economic-development efforts.
+These outcomes should not be assumed. A data center does not automatically improve broadband access for residents, provide local businesses with cloud services, or create a substantial technology workforce simply because it operates nearby. Those outcomes would require deliberate partnerships, investment, and measurable commitments. The strongest community benefit would come from connecting the project to the region's existing educational, workforce, infrastructure, and economic-development efforts.
 
 ## 12. What remains to be established?
 
-The Metis presentation provides a useful introduction to the proposed facility, but several important matters remain unresolved.
+The Metis presentation provides a useful introduction to the proposed facility, but several important matters remain unresolved. Before the project advances through major approvals, the community should seek clear answers in five areas:
 
-Before the project advances through major approvals, the community should seek clear answers in five areas.
-
-**Technical feasibility:** Confirm the site, electrical capacity, utility requirements, cooling design, environmental impacts, and construction requirements.
-
-**Financial responsibility:** Establish who pays for infrastructure, public services, environmental safeguards, and long-term obligations.
-
-**Community benefits:** Define realistic employment, training, procurement, and economic-development commitments.
-
-**Public accountability:** Identify how commitments will be documented, monitored, reported, and enforced.
-
-**Long-term resilience:** Determine how the facility would respond to changes in ownership, electricity demand, technology, economic conditions, or eventual closure.
+- **Technical feasibility:** Confirm the site, electrical capacity, utility requirements, cooling design, environmental impacts, and construction requirements.
+- **Financial responsibility:** Establish who pays for infrastructure, public services, environmental safeguards, and long-term obligations.
+- **Community benefits:** Define realistic employment, training, procurement, and economic-development commitments.
+- **Public accountability:** Identify how commitments will be documented, monitored, reported, and enforced.
+- **Long-term resilience:** Determine how the facility would respond to changes in ownership, electricity demand, technology, economic conditions, or eventual closure.
 
 These questions do not presume that the development is unsuitable. They are reasonable requirements for evaluating a major industrial project.
 
 ## 13. A community-centered path forward
 
-The Eastern Upper Peninsula has extensive experience bringing organizations together to address challenges that no single institution can solve independently.
+The Eastern Upper Peninsula has extensive experience bringing organizations together to address challenges that no single institution can solve independently. That collaborative approach offers a useful foundation for evaluating this proposal. Local governments, Cloverland Electric Cooperative, economic-development organizations, schools, workforce partners, emergency services, businesses, and residents all have legitimate interests in the outcome, and their participation should help shape a transparent evaluation process.
 
-That collaborative approach offers a useful foundation for evaluating this proposal.
-
-Local governments, Cloverland Electric Cooperative, economic-development organizations, schools, workforce partners, emergency services, businesses, and residents all have legitimate interests in the outcome.
-
-Their participation should help shape a transparent evaluation process.
-
-A practical next step would be to develop a publicly accessible project information package containing the preliminary site plan, completed technical studies, utility arrangements, environmental findings, fiscal analysis, and proposed community-benefit commitments.
-
-The community should also have opportunities to review the information, ask questions, and receive documented responses before consequential decisions are made.
-
-Where commitments are made, they should be specific enough to measure and durable enough to remain meaningful over the life of the project.
+A practical next step would be to develop a publicly accessible project information package containing the preliminary site plan, completed technical studies, utility arrangements, environmental findings, fiscal analysis, and proposed community-benefit commitments. The community should have opportunities to review the information, ask questions, and receive documented responses before consequential decisions are made. Any commitments should be specific enough to measure and durable enough to remain meaningful over the life of the project.
 
 ## Conclusion: An opportunity that deserves careful evaluation
 
-The proposed Metis Technology Group data center could represent a significant new investment in Chippewa County. Its potential benefits include construction activity, permanent employment, workforce development, local contracting opportunities, and additional public revenue.
-
-The developer has also presented intentions to protect utility members, minimize water consumption, control noise, and manage environmental impacts.
-
-These are important starting points, but the community will ultimately need evidence that the project can deliver on those intentions.
+The proposed Metis Technology Group data center could represent a significant new investment in Chippewa County. Its potential benefits include construction activity, permanent employment, workforce development, local contracting opportunities, and additional public revenue. The developer has also presented intentions to protect utility members, minimize water consumption, control noise, and manage environmental impacts. These are important starting points, but the community will ultimately need evidence that the project can deliver on those intentions.
 
 The central question is not simply whether a data center can be built in the Kincheloe area. It is whether the facility can become a responsible, lasting contributor to the region's economic strength, infrastructure, workforce, and quality of life.
 
-**A sound community decision should be grounded in verified information, transparent commitments, fair allocation of costs and benefits, and meaningful public participation.**
-
-That approach gives both the developer and the community the best opportunity to build a relationship based on trust, accountability, and shared long-term value.
+**A sound community decision should be grounded in verified information, transparent commitments, fair allocation of costs and benefits, and meaningful public participation.** That approach gives both the developer and the community the best opportunity to build a relationship based on trust, accountability, and shared long-term value.
 
 ---
 

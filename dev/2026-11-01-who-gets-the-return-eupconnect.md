@@ -1,6 +1,6 @@
 ---
 layout: post
-status: draft
+status: proposed
 title: "Who Gets the Return?"
 subtitle: "A Holistic ROI Framework for Infrastructure and Regional Economic Development"
 author: "Jason F. Kronemeyer"
