@@ -1,5 +1,6 @@
 ---
 layout: post
+status: proposed 
 title: "Beyond the Investment: Evaluating the Proposed Metis Data Center Through Holistic ROI"
 date: 2026-12-14
 categories:
