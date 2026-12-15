@@ -22,7 +22,7 @@ description: "A prospective research proposal to evaluate the Metis Technology G
 
 ## The investment is only the beginning
 
-When a major infrastructure project is proposed for a rural community, discussion often begins with the size of the investment, the number of jobs it might create, and the public revenue it might generate. These questions matter, but they do not establish the full value of a project. A \$150 million investment is not automatically a \$150 million community benefit. Capital may flow through construction contracts, specialized equipment, and outside suppliers, while the lasting effects depend on who participates, what obligations remain, and which capabilities endure after construction.
+When a major infrastructure project is proposed for a rural community, discussion often begins with the size of the investment, the number of jobs it might create, and the public revenue it might generate. These questions matter, but they do not establish the full value of a project. A \\\$150 million investment is not automatically a \\\$150 million community benefit. Capital may flow through construction contracts, specialized equipment, and outside suppliers, while the lasting effects depend on who participates, what obligations remain, and which capabilities endure after construction.
 
 The proposed Metis Technology Group data center in the Kincheloe area of Kinross Charter Township, Chippewa County, Michigan, presents an opportunity to study this distinction before outcomes are known. Rather than treating the proposal as evidence of either success or failure, I propose a longitudinal application of my **Holistic Return on Investment (Holistic ROI)** framework. The purpose is to examine four distinct but interacting dimensions of value: **Owner Return, User Return, Community Return, and Opportunity Value**.
 
@@ -31,7 +31,7 @@ This is a research proposal—not an endorsement, opposition statement, engineer
 {% endcapture %}
 {% include callout.html type="info" title="Proposal status" content=proposal_status %}
 
-The accompanying [community briefing](https://www.jasonkronemeyer.com/dev/metis_chippewa_community_briefing.html) summarizes preliminary developer information, including a proposed 10 megawatts of information technology capacity and construction estimates around \$151.2 million, with a separate \$175 million planning scenario. Those figures are preliminary representations, not an independently verified budget or operating commitment. They establish the scale of the questions to investigate, not the answers.
+The accompanying [community briefing](https://www.jasonkronemeyer.com/dev/metis_chippewa_community_briefing.html) summarizes preliminary developer information, including a proposed 10 megawatts of information technology capacity and construction estimates around \\\$151.2 million, with a separate \\\$175 million planning scenario. Those figures are preliminary representations, not an independently verified budget or operating commitment. They establish the scale of the questions to investigate, not the answers.
 
 ## The research problem
 
