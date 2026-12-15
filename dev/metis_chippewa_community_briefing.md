@@ -1,5 +1,6 @@
 ---
 layout: post
+status: brief
 title: "Community Briefing: Proposed Metis Technology Group Data Center"
 subtitle: "Kincheloe Area, Chippewa County, Michigan"
 date: 2026-12-14
