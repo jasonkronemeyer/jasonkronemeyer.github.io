@@ -24,10 +24,6 @@ sources:
     url: "https://www.nytimes.com/2026/11/16/climate/permitting-bill-data-centers-electricity-rates.html?unlocked_article_code=1.RFE.y6uw.3iJHs-OG9VcX&smid=nytcore-android-share"
 ---
 
-# Holistic ROI for AI and Data-Center Infrastructure
-
-## From “Who Pays?” to “Who Benefits?”
-
 ## Executive Summary
 
 Artificial intelligence and data-center expansion are creating a new infrastructure bargain. Private facilities need enormous quantities of electricity, transmission capacity, land, communications infrastructure, and public permitting capacity. Conventional return-on-investment analysis can show whether a project works for its owner, but it does not adequately reveal when enabling costs are transferred to utility customers or when public infrastructure creates benefits that remain concentrated within a private facility.
