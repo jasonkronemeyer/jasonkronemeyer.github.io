@@ -1,15 +1,13 @@
 ---
-layout: post
+layout: research-note
 title: "From Software 2.0 to Governed Knowledge: A Research Note on Karpathy, CDI, and DOIN"
 date: 2026-12-18
 author: Jason Kronemeyer
 categories: [research-notes, artificial-intelligence, connected-data-intelligence]
 tags: [software-2-0, software-3-0, andrej-karpathy, CDI, DOIN, provenance, knowledge-governance]
-status: working-note
+status: research
 revision: cited-edition
 ---
-
-# From Software 2.0 to Governed Knowledge
 
 ## Research question
 
