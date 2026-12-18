@@ -23,6 +23,8 @@ From 1995 to 1999, I served as an Air Defense / Signals Intelligence Analyst wit
 - Supported **200+ Air Force and Navy reconnaissance missions**, helping safeguard aircraft and crews while preventing potential international incidents.
 - **Led the rollout of a new computer‑based graphics reporting program**—a project that earned recognition from the Director of the National Security Agency.
 
+![Jason AF](/assets/images/IMG_4395.jpeg)
+
 These experiences shaped my approach to technology and community work today: disciplined communication, systems thinking, and a deep respect for the people behind every mission—whether in national defense or rural broadband.
 
 ## What Drives Me
