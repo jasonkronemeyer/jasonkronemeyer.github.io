@@ -25,7 +25,7 @@ tags:
 
 *Why artificial intelligence makes computational understanding, Digital Citizenship, and community knowledge more important than ever*
 
-**By Jason Kronemeyer /| EUPConnect Collaborative**
+**By Jason Kronemeyer \| EUPConnect Collaborative**
 
 Artificial intelligence has made it remarkably easy to get answers. A student can ask a computer to explain a scientific concept, compare historical events, or help solve a mathematical problem and receive a convincing response in seconds.
 
