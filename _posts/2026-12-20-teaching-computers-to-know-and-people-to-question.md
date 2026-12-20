@@ -1,5 +1,6 @@
 ---
 layout: post
+status: review
 title: "Teaching Computers to Know, and People to Question"
 subtitle: "Why artificial intelligence makes computational understanding, Digital Citizenship, and community knowledge more important than ever"
 description: "How the First Five Things to Teach a Computer, Lifelong Digital Citizenship, and Connected Data Intelligence can help people critically evaluate AI and build community knowledge."
