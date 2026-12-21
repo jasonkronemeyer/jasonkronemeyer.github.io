@@ -69,3 +69,10 @@ If the Eastern Upper Peninsula continues to make progress in broadband, digital 
 
 *Jason Kronemeyer is a community technologist, Research Fellow at Michigan State University's Quello Center, and leader of the EUPConnect Collaborative. His work bridges applied research, digital opportunity, regional infrastructure, lifelong learning, and community capacity across Michigan’s Eastern Upper Peninsula.*
 
+## References
+
+Rhinesmith, C., Dagg, P. R., Bauer, J. M., Byrum, G., & Schill, A. (2023). *Digital Opportunities Compass: Metrics to Monitor, Evaluate, and Guide Broadband and Digital Equity Policy*. Merit Network and Quello Center, Michigan State University. [Original working paper](https://quello.msu.edu/divi/wp-content/uploads/2023/02/Digital-Opportunites-Compass-Paper-20220223.pdf).
+
+Bauer, J. M., Dagg, P. R., Rhinesmith, C., Byrum, G., & Schill, A. (2023). *A Comprehensive Framework to Monitor, Evaluate, and Guide Broadband and Digital Equity Policy*. https://doi.org/10.2139/ssrn.4557340
+
+---
