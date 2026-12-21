@@ -1,6 +1,6 @@
 ---
 layout: post
-status: brief
+status: draft
 title: "Michigan's Advanced Energy-Community Policies: Why CTTC Matters for Regional Workforce and Infrastructure"
 author: "Jason F. Kronemeyer"
 date: 2026-12-21
