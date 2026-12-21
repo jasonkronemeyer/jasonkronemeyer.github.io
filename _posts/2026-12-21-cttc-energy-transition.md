@@ -67,7 +67,15 @@ For the Eastern Upper Peninsula, a state framework is only part of the job. Comm
 
 Michigan has shown it is willing to prepare for change before it arrives. CTTC is how our region can do the same.
 
-![Conceptual Energy, Electrical, Utility Pathway Image](/assets/images/IMG_4190.PNG)
+<figure>
+  <img src="/assets/images/IMG_4190.PNG" alt="Conceptual CTTC pathway from exploring careers through building skills, learning, installation, maintenance, response and engineering">
+  <figcaption><strong>Figure 1:</strong> A conceptual pathway for electrical utility careers, from early exploration and foundational skills through field installation, system maintenance, emergency response and engineering. <strong>Note:</strong> This image is conceptual and was developed by the author.</figcaption>
+</figure>
+
+<figure>
+  <img src="/assets/images/IMG_4190.PNG" alt="Conceptual connected infrastructure pathway linking local skills, training partners and community opportunities">
+  <figcaption><strong>Figure 2:</strong> A conceptual view of the connected infrastructure pathways CTTC could support, linking energy, broadband, utility operations, training partners and regional opportunity. <strong>Note:</strong> This image is conceptual and was developed by the author.</figcaption>
+</figure>
 ---
 
 ## References
