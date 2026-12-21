@@ -66,6 +66,8 @@ The Resources for the Future report describes states testing a mix of interventi
 For the Eastern Upper Peninsula, a state framework is only part of the job. Communities also need a place where people actually learn the skills the next economy requires. CTTC can be that place. It can turn statewide transition policy into local apprenticeships, credentials and careers.
 
 Michigan has shown it is willing to prepare for change before it arrives. CTTC is how our region can do the same.
+
+![Conceptual Energy, Electrical, Utility Pathway Image](/assets/images/IMG_4190.PNG)
 ---
 
 ## References
