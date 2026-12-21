@@ -11,12 +11,14 @@ tags:
   - Holistic ROI
   - Digital Opportunities Compass
   - EUPConnect
-status: draft
+status: proposed
 ---
 
 The three captions below are formatted in Markdown, preserving their distinct purposes and intellectual attribution.
 
 ## Option 1: Comprehensive Caption (Recommended)
+
+![Figure: DOIN: Connecting People, Knowledge, and Opportunity](/assets/images/IMG_4424.png)
 
 **Figure: DOIN: Connecting People, Knowledge, and Opportunity.**
 
