@@ -65,6 +65,7 @@ The longer I participate in this work, the more convinced I become that communit
 
 If the Eastern Upper Peninsula continues to make progress in broadband, digital opportunity, education, workforce development, and community vitality, it will not be because of any single organization, technology, or funding source. It will be because generations of institutions and leaders chose to invest in one another. The networks we bury in the ground will eventually require replacement. The grants that support them will eventually expire. But the civic infrastructure we build through enduring relationships can compound over time, creating new opportunities long after the original projects have faded from memory. In that sense, the most important infrastructure we are building cannot be measured in miles of fiber or dollars invested. It is measured in the ability of people, organizations, and communities to learn together, govern together, and create a future that none of them could achieve alone.
 
-——
+—— 
+
 *Jason Kronemeyer is a community technologist, Research Fellow at Michigan State University's Quello Center, and leader of the EUPConnect Collaborative. His work bridges applied research, digital opportunity, regional infrastructure, lifelong learning, and community capacity across Michigan’s Eastern Upper Peninsula.*
 
