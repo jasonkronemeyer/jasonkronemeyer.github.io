@@ -73,7 +73,7 @@ Michigan has shown it is willing to prepare for change before it arrives. CTTC i
 </figure>
 
 <figure>
-  <img src="/assets/images/IMG_4185.PNG" alt="Conceptual connected infrastructure pathway linking local skills, training partners and community opportunities">
+  <img src="/assets/images/IMG_4185.png" alt="Conceptual connected infrastructure pathway linking local skills, training partners and community opportunities">
   <figcaption><strong>Figure 2:</strong> A conceptual view of the connected infrastructure pathways CTTC could support, linking energy, broadband, utility operations, training partners and regional opportunity. <strong>Note:</strong> This image is conceptual and was developed by the author.</figcaption>
 </figure>
 ---
