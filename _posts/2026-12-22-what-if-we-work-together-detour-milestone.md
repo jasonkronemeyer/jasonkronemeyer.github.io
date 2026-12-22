@@ -1,5 +1,5 @@
 ---
-title: "What IF We Work Together? Fiber Reaches DeTour School"
+title: "What If We Work Together? Fiber Reaches DeTour School"
 author: "Jason Kronemeyer"
 date: 2026-12-22
 description: "Ten years after a provider said no business case could bring fiber from DeTour to Pickford, Highline spliced fiber into DeTour Area Schools, which is a milestone for the EUPConnect Collaborative and for student connectivity in the Eastern Upper Peninsula."
@@ -14,7 +14,7 @@ tags:
   - Digital equity
   - Public-private partnership
   - Next Generation 911
-status: draft
+status: story
 ---
 
 Last week marked a major milestone for the EUPConnect Collaborative, and, personally, for my career.
@@ -61,6 +61,6 @@ Between the public and private partners who have invested in fiber infrastructur
 
 Seeing what we envisioned, planned, drew up and built by listening to our communities is very gratifying.
 
-Everywhere I drive now, I can see that students who live outside of town, out near the edges of their school districts, can connect from home. Their learning doesn't have to stop when they leave school. They can learn anytime, anywhere.
+Everywhere I drive now, I can see that students who live outside of town, out near the edges of their school districts, can connect from home. Their learning doesn't have to stop when they leave school. They can learn anytime, anywhere they might be.
 
 That was always the point, and it happened because we worked together.
