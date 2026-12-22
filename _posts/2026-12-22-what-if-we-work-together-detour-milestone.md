@@ -1,4 +1,5 @@
 ---
+layout: post
 title: "What If We Work Together? Fiber Reaches DeTour School"
 author: "Jason Kronemeyer"
 date: 2026-12-22
