@@ -23,9 +23,6 @@ description: >-
 math: true
 ---
 
-# Teaching Computers to Find What Matters
-## Understanding F1 and Connected Data Intelligence
-
 **Grades:** 9–12  
 **Subjects:** Computer Science, Mathematics, Data Science, AI Literacy  
 **Time:** 55–60 minutes  
