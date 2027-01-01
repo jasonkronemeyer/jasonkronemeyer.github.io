@@ -17,10 +17,10 @@ tags:
   - Open Source
 description: "A first-person account of DOIN's evolution from a community data concept into a research agenda connecting human networks, accountable knowledge, and continuous policy learning."
 excerpt: "Infrastructure is a starting line. DOIN explores what it would take for communities to connect evidence, relationships, and local knowledge so they can learn and act together."
-status: draft
+status: op-ed
 ---
 
-For nearly two decades, much of my work in Michigan's Eastern Upper Peninsula has focused on helping communities build the infrastructure, partnerships, and capabilities needed to participate in a changing digital world. Broadband has been an important part of that work, but the longer I have been involved, the clearer one lesson has become: **infrastructure is a starting line, not the finish line.** What matters is what people and communities become capable of doing once that infrastructure is in place.
+For nearly three decades, much of my work in Michigan's Eastern Upper Peninsula has focused on helping communities build the infrastructure, partnerships, and capabilities needed to participate in a changing digital world. Broadband has been an important part of that work, but the longer I have been involved, the clearer one lesson has become: **infrastructure is a starting line, not the finish line.** What matters is what people and communities become capable of doing once that infrastructure is in place.
 
 That lesson is at the heart of the Digital Opportunities Intelligence Network, or **DOIN**. Over the past several months, DOIN has evolved from a question about fragmented community information into a more defined research agenda connecting knowledge infrastructure, artificial intelligence, human relationships, open-source development, and continuous policy learning. I want to share that progress without confusing a promising design with a finished system. Some parts of the work are now documented and testable; others remain hypotheses that need collaborators, implementation, and evidence.
 
