@@ -4,7 +4,7 @@ title: "Who Gets the Return?"
 subtitle: "Rethinking Infrastructure Investment Through Holistic ROI"
 date: 2027-01-02
 author: "Jason F. Kronemeyer"
-status: story
+status: research
 categories:
   - Digital Opportunity
   - Broadband Policy
